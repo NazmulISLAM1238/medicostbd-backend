@@ -1,0 +1,1198 @@
+{
+  "knowledgeBase": {
+    "chest": {
+      "symptomText": "গত 3 দিন ধরে আমার বুকের বাম পাশে চাপ ব্যথা করছে এবং সিঁড়ি দিয়ে উঠলে শ্বাসকষ্ট হয়।",
+      "condition": "হৃদরোগ বা অ্যানজাইনা (Cardiac Issue / Angina)",
+      "advice": "শারীরিক পরিশ্রম আপাতত বন্ধ রাখুন এবং দ্রুত একজন হৃদরোগ বিশেষজ্ঞের (Cardiologist) পরামর্শ নিন।",
+      "dept": "Cardiology (হৃদরোগ বিভাগ)",
+      "deptKey": "Cardiology",
+      "tests": [
+        "ECG (ইসিজি - 12 লিড)",
+        "Echocardiogram (ইকোকার্ডিওগ্রাম)",
+        "Troponin-I ও Lipid Profile রক্ত পরীক্ষা"
+      ],
+      "emergencySigns": [
+        "বুকের ব্যথা বাম হাত, চোয়াল বা পিঠে ছড়িয়ে পড়া",
+        "অতিরিক্ত ঘাম হওয়া ও মাথা ঘোরা",
+        "বিশ্রামেও তীব্র শ্বাসকষ্ট থাকা"
+      ],
+      "costs": {
+        "gov": {
+          "total": "৳ 600 - ৳ 1,200",
+          "doc": "৳ 10 - ৳ 30",
+          "test": "৳ 600 - ৳ 1,100"
+        },
+        "mid": {
+          "total": "৳ 3,500 - ৳ 4,800",
+          "doc": "৳ 800 - ৳ 1,000",
+          "test": "৳ 2,700 - ৳ 3,800"
+        },
+        "prem": {
+          "total": "৳ 6,500 - ৳ 9,000",
+          "doc": "৳ 1,200 - ৳ 1,500",
+          "test": "৳ 5,300 - ৳ 7,500"
+        }
+      }
+    },
+    "stomach": {
+      "symptomText": "গতকাল থেকে পেটের ডান দিকে তীব্র ব্যথা করছে, সাথে হালকা জ্বর এবং বমি ভাব আছে।",
+      "condition": "অ্যাপেন্ডিসাইটিস বা গলব্লাডার স্টোন (Appendicitis / Gallstone)",
+      "advice": "পেটের ডান দিকে তীব্র ব্যথা হলে চিকিৎসকের পরামর্শ ছাড়া ব্যথার ওষুধ না খেয়ে দ্রুত সার্জারি বিশেষজ্ঞ দেখান।",
+      "dept": "Surgery (জেনারেল সার্জারি)",
+      "deptKey": "Surgery",
+      "tests": [
+        "USG of Whole Abdomen (হোল অ্যাবডোমেন আল্ট্রাসনোগ্রাম)",
+        "CBC (Complete Blood Count) রক্ত পরীক্ষা",
+        "Urine R/M/E পরীক্ষা"
+      ],
+      "emergencySigns": [
+        "পেট শক্ত হয়ে যাওয়া ও অসহ্য ব্যথা",
+        "বারবার বমি হওয়া ও পানি ধরে রাখতে না পারা",
+        "উচ্চ জ্বরের সাথে কাঁপুনি"
+      ],
+      "costs": {
+        "gov": {
+          "total": "৳ 400 - ৳ 800",
+          "doc": "৳ 10 - ৳ 30",
+          "test": "৳ 400 - ৳ 750"
+        },
+        "mid": {
+          "total": "৳ 2,400 - ৳ 3,200",
+          "doc": "৳ 700 - ৳ 900",
+          "test": "৳ 1,700 - ৳ 2,300"
+        },
+        "prem": {
+          "total": "৳ 4,500 - ৳ 6,500",
+          "doc": "৳ 1,000 - ৳ 1,500",
+          "test": "৳ 3,500 - ৳ 5,000"
+        }
+      }
+    },
+    "fever": {
+      "symptomText": "4 দিন ধরে তীব্র জ্বর, মাথা ব্যথা, চোখের পেছনে ব্যথা এবং শরীর প্রচণ্ড দুর্বল।",
+      "condition": "ডেঙ্গু জ্বর বা ভাইরাল ফিভার (Dengue / Viral Fever)",
+      "advice": "প্রচুর তরল খাবার (ওআরএস, ডাবের পানি) পান করুন। ব্যথানাশক (NSAIDs যেমন Ibuprofen/Diclofenac) পরিহার করুন এবং দ্রুত ডেঙ্গু ও প্লাটিলেট পরীক্ষা করান।",
+      "dept": "Medicine (মেডিসিন বিভাগ)",
+      "deptKey": "Medicine",
+      "tests": [
+        "CBC with Platelet Count ও Hematocrit (HCT)",
+        "Dengue NS1 Antigen / IgG & IgM",
+        "SGPT (Liver Function Test)"
+      ],
+      "emergencySigns": [
+        "মাড়ি, নাক বা মলের সাথে রক্তপাত",
+        "তীব্র পেট ব্যথা ও ক্রমাগত বমি",
+        "রক্তচাপ কমে যাওয়া বা অতিরিক্ত ঝিমুনি"
+      ],
+      "costs": {
+        "gov": {
+          "total": "৳ 200 - ৳ 500",
+          "doc": "৳ 10 - ৳ 30",
+          "test": "৳ 200 - ৳ 450"
+        },
+        "mid": {
+          "total": "৳ 1,800 - ৳ 2,500",
+          "doc": "৳ 600 - ৳ 800",
+          "test": "৳ 1,200 - ৳ 1,700"
+        },
+        "prem": {
+          "total": "৳ 3,500 - ৳ 4,800",
+          "doc": "৳ 1,000 - ৳ 1,200",
+          "test": "৳ 2,500 - ৳ 3,600"
+        }
+      }
+    }
+  },
+  "doctors": [
+    {
+      "id": 1,
+      "hospId": 1,
+      "name": "ডাঃ রফিকুল ইসলাম",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "ঢাকা মেডিকেল কলেজ হাসপাতাল (DMCH)",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-38210"
+    },
+    {
+      "id": 2,
+      "hospId": 2,
+      "name": "ডাঃ মাহমুদুল হাসান",
+      "deg": "MBBS, FCPS (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "ইবনে সিনা হাসপাতাল ও ডায়াগনস্টিক",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 800,
+      "status": "Active",
+      "bmdcReg": "A-41902"
+    },
+    {
+      "id": 3,
+      "hospId": 3,
+      "name": "প্রফেসর ডাঃ সাইফুল আলম",
+      "deg": "MBBS, FRCP (UK)",
+      "dept": "Cardiology",
+      "hosp": "স্কয়ার হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-19405"
+    },
+    {
+      "id": 4,
+      "hospId": 2,
+      "name": "ডাঃ আয়েশা সিদ্দিকা",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "ইবনে সিনা হাসপাতাল ও ডায়াগনস্টিক",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (6PM-9PM)",
+      "fee": 700,
+      "status": "Active",
+      "bmdcReg": "A-45811"
+    },
+    {
+      "id": 5,
+      "hospId": 3,
+      "name": "ডাঃ তানভীর আহমেদ",
+      "deg": "MBBS, MD (Medicine)",
+      "dept": "Medicine",
+      "hosp": "স্কয়ার হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (3PM-7PM)",
+      "fee": 1200,
+      "status": "Active",
+      "bmdcReg": "A-33109"
+    },
+    {
+      "id": 6,
+      "hospId": 4,
+      "name": "ডাঃ কামরুল হাসান",
+      "deg": "MBBS, FCPS (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "পার্কভিউ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 700,
+      "status": "Active",
+      "bmdcReg": "A-39822"
+    },
+    {
+      "id": 7,
+      "hospId": 1,
+      "name": "ডাঃ রাশেদ সরকার",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "ঢাকা মেডিকেল কলেজ হাসপাতাল (DMCH)",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-40215"
+    },
+    {
+      "id": 8,
+      "hospId": 1,
+      "name": "ডাঃ নাসরিন ইসলাম",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "ঢাকা মেডিকেল কলেজ হাসপাতাল (DMCH)",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-44120"
+    },
+    {
+      "id": 9,
+      "hospId": 2,
+      "name": "ডাঃ তানভীর চৌধুরী",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "ইবনে সিনা হাসপাতাল ও ডায়াগনস্টিক",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 800,
+      "status": "Active",
+      "bmdcReg": "A-47901"
+    },
+    {
+      "id": 10,
+      "hospId": 3,
+      "name": "ডাঃ সাবরিনা মিয়া",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "স্কয়ার হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-28540"
+    },
+    {
+      "id": 11,
+      "hospId": 3,
+      "name": "ডাঃ মাহমুদ রহমান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "স্কয়ার হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-31094"
+    },
+    {
+      "id": 12,
+      "hospId": 4,
+      "name": "ডাঃ শারমিন খান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "পার্কভিউ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 800,
+      "status": "Active",
+      "bmdcReg": "A-42819"
+    },
+    {
+      "id": 13,
+      "hospId": 4,
+      "name": "ডাঃ আরিফ হাসান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "পার্কভিউ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 800,
+      "status": "Active",
+      "bmdcReg": "A-43910"
+    },
+    {
+      "id": 14,
+      "hospId": 5,
+      "name": "ডাঃ জান্নাত আহমেদ",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "পপুলার ডায়াগনস্টিক সেন্টার",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 800,
+      "status": "Active",
+      "bmdcReg": "A-46102"
+    },
+    {
+      "id": 15,
+      "hospId": 5,
+      "name": "ডাঃ হাবিব সরকার",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "পপুলার ডায়াগনস্টিক সেন্টার",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (5PM-9PM)",
+      "fee": 800,
+      "status": "Active",
+      "bmdcReg": "A-46500"
+    },
+    {
+      "id": 16,
+      "hospId": 6,
+      "name": "ডাঃ তাসলিমা ইসলাম",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (পিজি হাসপাতাল)",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-35012"
+    },
+    {
+      "id": 17,
+      "hospId": 6,
+      "name": "ডাঃ কামরুল খান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (পিজি হাসপাতাল)",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-36119"
+    },
+    {
+      "id": 18,
+      "hospId": 6,
+      "name": "ডাঃ ফারহানা হাসান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (পিজি হাসপাতাল)",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-37205"
+    },
+    {
+      "id": 19,
+      "hospId": 7,
+      "name": "ডাঃ রাশেদ আহমেদ",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-39100"
+    },
+    {
+      "id": 20,
+      "hospId": 7,
+      "name": "ডাঃ নাসরিন সরকার",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-39450"
+    },
+    {
+      "id": 21,
+      "hospId": 7,
+      "name": "ডাঃ তানভীর ইসলাম",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-39880"
+    },
+    {
+      "id": 22,
+      "hospId": 8,
+      "name": "ডাঃ সাবরিনা চৌধুরী",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "রাজশাহী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রাজশাহী",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-41002"
+    },
+    {
+      "id": 23,
+      "hospId": 8,
+      "name": "ডাঃ মাহমুদ মিয়া",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "রাজশাহী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রাজশাহী",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-41230"
+    },
+    {
+      "id": 24,
+      "hospId": 8,
+      "name": "ডাঃ শারমিন রহমান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "রাজশাহী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রাজশাহী",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-41590"
+    },
+    {
+      "id": 25,
+      "hospId": 9,
+      "name": "ডাঃ আরিফ খান",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "খুলনা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "খুলনা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-42010"
+    },
+    {
+      "id": 26,
+      "hospId": 9,
+      "name": "ডাঃ জান্নাত হাসান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "খুলনা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "খুলনা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-42300"
+    },
+    {
+      "id": 27,
+      "hospId": 9,
+      "name": "ডাঃ হাবিব আহমেদ",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "খুলনা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "খুলনা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-42680"
+    },
+    {
+      "id": 28,
+      "hospId": 10,
+      "name": "ডাঃ তাসলিমা সরকার",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "শের-ই-বাংলা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "বরিশাল",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-43011"
+    },
+    {
+      "id": 29,
+      "hospId": 10,
+      "name": "ডাঃ কামরুল রহমান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "শের-ই-বাংলা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "বরিশাল",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-43290"
+    },
+    {
+      "id": 30,
+      "hospId": 10,
+      "name": "ডাঃ ফারহানা খান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "শের-ই-বাংলা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "বরিশাল",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-43500"
+    },
+    {
+      "id": 31,
+      "hospId": 11,
+      "name": "ডাঃ রাশেদ হাসান",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "সিলেট এম.এ.জি. ওসমানী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "সিলেট",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-44019"
+    },
+    {
+      "id": 32,
+      "hospId": 11,
+      "name": "ডাঃ নাসরিন আহমেদ",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "সিলেট এম.এ.জি. ওসমানী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "সিলেট",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-44290"
+    },
+    {
+      "id": 33,
+      "hospId": 11,
+      "name": "ডাঃ তানভীর সরকার",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "সিলেট এম.এ.জি. ওসমানী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "সিলেট",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-44510"
+    },
+    {
+      "id": 34,
+      "hospId": 12,
+      "name": "ডাঃ সাবরিনা ইসলাম",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "রংপুর মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রংপুর",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-45011"
+    },
+    {
+      "id": 35,
+      "hospId": 12,
+      "name": "ডাঃ মাহমুদ চৌধুরী",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "রংপুর মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রংপুর",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-45200"
+    },
+    {
+      "id": 36,
+      "hospId": 12,
+      "name": "ডাঃ শারমিন মিয়া",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "রংপুর মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রংপুর",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-45490"
+    },
+    {
+      "id": 37,
+      "hospId": 13,
+      "name": "ডাঃ আরিফ রহমান",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "ময়মনসিংহ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "ময়মনসিংহ",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-46001"
+    },
+    {
+      "id": 38,
+      "hospId": 13,
+      "name": "ডাঃ জান্নাত খান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "ময়মনসিংহ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "ময়মনসিংহ",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-46210"
+    },
+    {
+      "id": 39,
+      "hospId": 13,
+      "name": "ডাঃ হাবিব হাসান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "ময়মনসিংহ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "ময়মনসিংহ",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-46490"
+    },
+    {
+      "id": 40,
+      "hospId": 14,
+      "name": "ডাঃ তাসলিমা আহমেদ",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "শহীদ তাজউদ্দীন আহমদ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "গাজীপুর",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-47010"
+    },
+    {
+      "id": 41,
+      "hospId": 14,
+      "name": "ডাঃ কামরুল সরকার",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "শহীদ তাজউদ্দীন আহমদ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "গাজীপুর",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-47220"
+    },
+    {
+      "id": 42,
+      "hospId": 14,
+      "name": "ডাঃ ফারহানা ইসলাম",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "শহীদ তাজউদ্দীন আহমদ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "গাজীপুর",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-47480"
+    },
+    {
+      "id": 43,
+      "hospId": 15,
+      "name": "ডাঃ রাশেদ চৌধুরী",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "কুমিল্লা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "কুমিল্লা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-48005"
+    },
+    {
+      "id": 44,
+      "hospId": 15,
+      "name": "ডাঃ নাসরিন মিয়া",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "কুমিল্লা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "কুমিল্লা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-48215"
+    },
+    {
+      "id": 45,
+      "hospId": 15,
+      "name": "ডাঃ তানভীর রহমান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "কুমিল্লা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "কুমিল্লা",
+      "time": "শনি - বৃহ (সকাল 9টা - দুপুর 1টা)",
+      "fee": 20,
+      "status": "Active",
+      "bmdcReg": "A-48490"
+    },
+    {
+      "id": 46,
+      "hospId": 16,
+      "name": "ডাঃ সাবরিনা খান",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "ইউনাইটেড হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-25104"
+    },
+    {
+      "id": 47,
+      "hospId": 16,
+      "name": "ডাঃ মাহমুদ হাসান",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "ইউনাইটেড হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-26300"
+    },
+    {
+      "id": 48,
+      "hospId": 16,
+      "name": "ডাঃ শারমিন আহমেদ",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "ইউনাইটেড হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-27910"
+    },
+    {
+      "id": 49,
+      "hospId": 17,
+      "name": "ডাঃ আরিফ সরকার",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "এভারকেয়ার হাসপাতাল ঢাকা",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-22108"
+    },
+    {
+      "id": 50,
+      "hospId": 17,
+      "name": "ডাঃ জান্নাত ইসলাম",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "এভারকেয়ার হাসপাতাল ঢাকা",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-23490"
+    },
+    {
+      "id": 51,
+      "hospId": 17,
+      "name": "ডাঃ হাবিব চৌধুরী",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "এভারকেয়ার হাসপাতাল ঢাকা",
+      "dist": "ঢাকা",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-24810"
+    },
+    {
+      "id": 52,
+      "hospId": 18,
+      "name": "ডাঃ কামরুল চৌধুরী",
+      "deg": "MBBS, MD (Cardiology)",
+      "dept": "Cardiology",
+      "hosp": "ইম্পেরিয়াল হাসপাতাল লিমিটেড",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-29012"
+    },
+    {
+      "id": 53,
+      "hospId": 18,
+      "name": "ডাঃ ফারহানা মিয়া",
+      "deg": "MBBS, FCPS (Surgery)",
+      "dept": "Surgery",
+      "hosp": "ইম্পেরিয়াল হাসপাতাল লিমিটেড",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-29450"
+    },
+    {
+      "id": 54,
+      "hospId": 18,
+      "name": "ডাঃ রাশেদ রহমান",
+      "deg": "MBBS, FCPS (Medicine)",
+      "dept": "Medicine",
+      "hosp": "ইম্পেরিয়াল হাসপাতাল লিমিটেড",
+      "dist": "চট্টগ্রাম",
+      "time": "শনি - বৃহ (4PM-8PM)",
+      "fee": 1500,
+      "status": "Active",
+      "bmdcReg": "A-29880"
+    }
+  ],
+  "costs": [
+    {
+      "id": 1,
+      "name": "CBC (Complete Blood Count)",
+      "cat": "Lab Test",
+      "gov": 150,
+      "mid": 400,
+      "prem": 650
+    },
+    {
+      "id": 2,
+      "name": "Echocardiogram (ইকোকার্ডিওগ্রাম)",
+      "cat": "Imaging",
+      "gov": 400,
+      "mid": 1800,
+      "prem": 3200
+    },
+    {
+      "id": 3,
+      "name": "USG of Whole Abdomen",
+      "cat": "Imaging",
+      "gov": 300,
+      "mid": 1200,
+      "prem": 2500
+    },
+    {
+      "id": 4,
+      "name": "সিজারিয়ান ডেলিভারি প্যাকেজ (C-Section)",
+      "cat": "Surgery Package",
+      "gov": 8000,
+      "mid": 40000,
+      "prem": 95000
+    },
+    {
+      "id": 5,
+      "name": "ECG (12 লিড ইসিজি)",
+      "cat": "Cardiac Test",
+      "gov": 80,
+      "mid": 300,
+      "prem": 600
+    },
+    {
+      "id": 6,
+      "name": "Dengue NS1 Antigen Test",
+      "cat": "Lab Test",
+      "gov": 100,
+      "mid": 300,
+      "prem": 500
+    },
+    {
+      "id": 7,
+      "name": "ল্যাপারোস্কোপিক অ্যাপেন্ডিসেকটমি (অপারেশন)",
+      "cat": "Surgery Package",
+      "gov": 5000,
+      "mid": 28000,
+      "prem": 65000
+    },
+    {
+      "id": 8,
+      "name": "Lipid Profile (ফাস্টিং কোলেস্টেরল)",
+      "cat": "Lab Test",
+      "gov": 300,
+      "mid": 850,
+      "prem": 1400
+    }
+  ],
+  "hospitals": [
+    {
+      "id": 1,
+      "tier": "gov",
+      "name": "ঢাকা মেডিকেল কলেজ হাসপাতাল (DMCH)",
+      "dist": "ঢাকা",
+      "type": "সরকারি (Govt)",
+      "addr": "বকশীবাজার, ঢাকা",
+      "cabin": 1000,
+      "phone": "02-55165088"
+    },
+    {
+      "id": 2,
+      "tier": "mid",
+      "name": "ইবনে সিনা হাসপাতাল ও ডায়াগনস্টিক",
+      "dist": "ঢাকা",
+      "type": "প্রাইভেট (Mid-Range)",
+      "addr": "ধানমন্ডি 15, ঢাকা",
+      "cabin": 3500,
+      "phone": "10615"
+    },
+    {
+      "id": 3,
+      "tier": "prem",
+      "name": "স্কয়ার হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "type": "কর্পোরেট (Premium)",
+      "addr": "পান্থপথ, ঢাকা",
+      "cabin": 10000,
+      "phone": "10616"
+    },
+    {
+      "id": 4,
+      "tier": "mid",
+      "name": "পার্কভিউ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "type": "প্রাইভেট (Mid-Range)",
+      "addr": "পাঁচলাইশ, চট্টগ্রাম",
+      "cabin": 3000,
+      "phone": "031-657901"
+    },
+    {
+      "id": 5,
+      "tier": "mid",
+      "name": "পপুলার ডায়াগনস্টিক সেন্টার ও হাসপাতাল",
+      "dist": "ঢাকা",
+      "type": "প্রাইভেট (Mid-Range)",
+      "addr": "ধানমন্ডি 2, ঢাকা",
+      "cabin": 3000,
+      "phone": "10636"
+    },
+    {
+      "id": 6,
+      "tier": "gov",
+      "name": "বঙ্গবন্ধু শেখ মুজিব মেডিকেল বিশ্ববিদ্যালয় (পিজি হাসপাতাল)",
+      "dist": "ঢাকা",
+      "type": "সরকারি (Govt)",
+      "addr": "শাহবাগ, ঢাকা",
+      "cabin": 1000,
+      "phone": "02-55165760"
+    },
+    {
+      "id": 7,
+      "tier": "gov",
+      "name": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতাল",
+      "dist": "চট্টগ্রাম",
+      "type": "সরকারি (Govt)",
+      "addr": "চকবাজার, চট্টগ্রাম",
+      "cabin": 1000,
+      "phone": "031-619400"
+    },
+    {
+      "id": 8,
+      "tier": "gov",
+      "name": "রাজশাহী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রাজশাহী",
+      "type": "সরকারি (Govt)",
+      "addr": "লক্ষ্মীপুর, রাজশাহী",
+      "cabin": 1000,
+      "phone": "0721-776001"
+    },
+    {
+      "id": 9,
+      "tier": "gov",
+      "name": "খুলনা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "খুলনা",
+      "type": "সরকারি (Govt)",
+      "addr": "বয়রা, খুলনা",
+      "cabin": 1000,
+      "phone": "041-760350"
+    },
+    {
+      "id": 10,
+      "tier": "gov",
+      "name": "শের-ই-বাংলা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "বরিশাল",
+      "type": "সরকারি (Govt)",
+      "addr": "বান্দ রোড, বরিশাল",
+      "cabin": 1000,
+      "phone": "0431-2173547"
+    },
+    {
+      "id": 11,
+      "tier": "gov",
+      "name": "সিলেট এম.এ.জি. ওসমানী মেডিকেল কলেজ হাসপাতাল",
+      "dist": "সিলেট",
+      "type": "সরকারি (Govt)",
+      "addr": "কাজলশাহ, সিলেট",
+      "cabin": 1000,
+      "phone": "0821-713667"
+    },
+    {
+      "id": 12,
+      "tier": "gov",
+      "name": "রংপুর মেডিকেল কলেজ হাসপাতাল",
+      "dist": "রংপুর",
+      "type": "সরকারি (Govt)",
+      "addr": "ধাপ, রংপুর",
+      "cabin": 1000,
+      "phone": "0521-62160"
+    },
+    {
+      "id": 13,
+      "tier": "gov",
+      "name": "ময়মনসিংহ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "ময়মনসিংহ",
+      "type": "সরকারি (Govt)",
+      "addr": "চরপাড়া, ময়মনসিংহ",
+      "cabin": 1000,
+      "phone": "091-66063"
+    },
+    {
+      "id": 14,
+      "tier": "gov",
+      "name": "শহীদ তাজউদ্দীন আহমদ মেডিকেল কলেজ হাসপাতাল",
+      "dist": "গাজীপুর",
+      "type": "সরকারি (Govt)",
+      "addr": "জয়দেবপুর, গাজীপুর",
+      "cabin": 1000,
+      "phone": "02-49261428"
+    },
+    {
+      "id": 15,
+      "tier": "gov",
+      "name": "কুমিল্লা মেডিকেল কলেজ হাসপাতাল",
+      "dist": "কুমিল্লা",
+      "type": "সরকারি (Govt)",
+      "addr": "কোচাইতলী, কুমিল্লা",
+      "cabin": 1000,
+      "phone": "081-65562"
+    },
+    {
+      "id": 16,
+      "tier": "prem",
+      "name": "ইউনাইটেড হাসপাতাল লিমিটেড",
+      "dist": "ঢাকা",
+      "type": "কর্পোরেট (Premium)",
+      "addr": "গুলশান 2, ঢাকা",
+      "cabin": 10000,
+      "phone": "10666"
+    },
+    {
+      "id": 17,
+      "tier": "prem",
+      "name": "এভারকেয়ার হাসপাতাল ঢাকা",
+      "dist": "ঢাকা",
+      "type": "কর্পোরেট (Premium)",
+      "addr": "বসুন্ধরা আবাসিক এলাকা, ঢাকা",
+      "cabin": 10000,
+      "phone": "10678"
+    },
+    {
+      "id": 18,
+      "tier": "prem",
+      "name": "ইম্পেরিয়াল হাসপাতাল লিমিটেড",
+      "dist": "চট্টগ্রাম",
+      "type": "কর্পোরেট (Premium)",
+      "addr": "পাহাড়তলী, চট্টগ্রাম",
+      "cabin": 10000,
+      "phone": "09612-247247"
+    }
+  ],
+  "medicines": [
+    {
+      "id": 101,
+      "name": "Napa Extend 665 mg",
+      "generic": "Paracetamol",
+      "company": "Beximco Pharma",
+      "category": "জ্বর ও ব্যথা",
+      "unit": "1 পাতা (12টি ট্যাবলেট)",
+      "mrp": 24,
+      "price": 22,
+      "icon": "fa-tablets",
+      "rx": false
+    },
+    {
+      "id": 102,
+      "name": "Sergel 20 mg",
+      "generic": "Esomeprazole",
+      "company": "Healthcare Pharma",
+      "category": "গ্যাস্ট্রিক ও আলসার",
+      "unit": "1 পাতা (10টি ক্যাপসুল)",
+      "mrp": 70,
+      "price": 63,
+      "icon": "fa-capsules",
+      "rx": false
+    },
+    {
+      "id": 103,
+      "name": "Maxpro 20 mg",
+      "generic": "Esomeprazole",
+      "company": "Renata Limited",
+      "category": "গ্যাস্ট্রিক ও আলসার",
+      "unit": "1 পাতা (14টি ট্যাবলেট)",
+      "mrp": 98,
+      "price": 88,
+      "icon": "fa-tablets",
+      "rx": false
+    },
+    {
+      "id": 104,
+      "name": "Bizoran 5/20 mg",
+      "generic": "Amlodipine + Olmesartan",
+      "company": "Beximco Pharma",
+      "category": "প্রেসার ও হৃদরোগ",
+      "unit": "1 পাতা (10টি ট্যাবলেট)",
+      "mrp": 160,
+      "price": 145,
+      "icon": "fa-heart-pulse",
+      "rx": false
+    },
+    {
+      "id": 105,
+      "name": "Comet 500 mg",
+      "generic": "Metformin HCl",
+      "company": "Square Pharma",
+      "category": "ডায়াবেটিস",
+      "unit": "1 পাতা (10টি ট্যাবলেট)",
+      "mrp": 40,
+      "price": 36,
+      "icon": "fa-prescription-bottle-medical",
+      "rx": false
+    },
+    {
+      "id": 106,
+      "name": "Monas 10 mg",
+      "generic": "Montelukast",
+      "company": "ACME Laboratories",
+      "category": "ঠান্ডা ও অ্যাজমা",
+      "unit": "1 পাতা (15টি ট্যাবলেট)",
+      "mrp": 262,
+      "price": 235,
+      "icon": "fa-lungs",
+      "rx": false
+    },
+    {
+      "id": 107,
+      "name": "Calbo-D",
+      "generic": "Calcium + Vitamin D3",
+      "company": "Square Pharma",
+      "category": "ভিটামিন ও ক্যালসিয়াম",
+      "unit": "1 কৌটা (30টি ট্যাবলেট)",
+      "mrp": 240,
+      "price": 216,
+      "icon": "fa-bone",
+      "rx": false
+    },
+    {
+      "id": 108,
+      "name": "Omron Digital BP Machine",
+      "generic": "Blood Pressure Monitor (HEM-7120)",
+      "company": "Omron Healthcare",
+      "category": "মেডিক্যাল জেনেরিক আইটেম",
+      "unit": "1টি মেশিন (5 বছর ওয়ারেন্টি)",
+      "mrp": 3500,
+      "price": 2950,
+      "icon": "fa-stethoscope",
+      "rx": false
+    }
+  ],
+  "deliveryZones": [
+    {
+      "district": "ঢাকা",
+      "fee": 60
+    },
+    {
+      "district": "চট্টগ্রাম",
+      "fee": 120
+    },
+    {
+      "district": "রাজশাহী",
+      "fee": 120
+    },
+    {
+      "district": "খুলনা",
+      "fee": 120
+    },
+    {
+      "district": "বরিশাল",
+      "fee": 120
+    },
+    {
+      "district": "সিলেট",
+      "fee": 120
+    },
+    {
+      "district": "রংপুর",
+      "fee": 120
+    },
+    {
+      "district": "ময়মনসিংহ",
+      "fee": 120
+    },
+    {
+      "district": "গাজীপুর",
+      "fee": 120
+    },
+    {
+      "district": "কুমিল্লা",
+      "fee": 120
+    }
+  ]
+}

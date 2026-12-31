@@ -1,0 +1,142 @@
+[
+  {
+    "key": "cabin",
+    "idSuffix": "cabin",
+    "name": "স্ট্যান্ডার্ড সিঙ্গেল এসি কেবিন ভাড়া",
+    "category": "Bed & Cabin",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "deluxeCabin",
+    "idSuffix": "deluxe-cabin",
+    "name": "ডিলাক্স / ভিআইপি কেবিন ভাড়া",
+    "category": "Bed & Cabin",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "ward",
+    "idSuffix": "ward",
+    "name": "জেনারেল বেড / ওয়ার্ড ভাড়া",
+    "category": "Bed & Cabin",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "icu",
+    "idSuffix": "icu",
+    "name": "ICU (আইসিইউ)",
+    "category": "Critical Care (ICU/NICU/CCU)",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "nicu",
+    "idSuffix": "nicu",
+    "name": "NICU (এনআইসিইউ)",
+    "category": "Critical Care (ICU/NICU/CCU)",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "ccu",
+    "idSuffix": "ccu",
+    "name": "CCU (সিসিইউ)",
+    "category": "Critical Care (ICU/NICU/CCU)",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "hdu",
+    "idSuffix": "hdu",
+    "name": "HDU (হাই ডিপেন্ডেন্সি ইউনিট)",
+    "category": "Critical Care (ICU/NICU/CCU)",
+    "unit": "প্রতিদিন"
+  },
+  {
+    "key": "cbc",
+    "idSuffix": "cbc",
+    "name": "CBC (Complete Blood Count)",
+    "category": "Lab Test",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "dengue",
+    "idSuffix": "dengue",
+    "name": "Dengue NS1 Antigen Test",
+    "category": "Lab Test",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "lipid",
+    "idSuffix": "lipid",
+    "name": "Lipid Profile (ফাস্টিং কোলেস্টেরল)",
+    "category": "Lab Test",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "creatinine",
+    "idSuffix": "creatinine",
+    "name": "Serum Creatinine ও SGPT",
+    "category": "Lab Test",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "ecg",
+    "idSuffix": "ecg",
+    "name": "ECG (12 লিড ইসিজি)",
+    "category": "Cardiac Test",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "echo",
+    "idSuffix": "echo",
+    "name": "Echocardiogram (ইকোকার্ডিওগ্রাম)",
+    "category": "Imaging",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "usgAbdomen",
+    "idSuffix": "usg",
+    "name": "USG of Whole Abdomen",
+    "category": "Imaging",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "xray",
+    "idSuffix": "xray",
+    "name": "Digital Chest X-Ray",
+    "category": "Imaging",
+    "unit": "প্রতি পরীক্ষা"
+  },
+  {
+    "key": "cSection",
+    "idSuffix": "csection",
+    "name": "সিজারিয়ান ডেলিভারি প্যাকেজ (C-Section)",
+    "category": "Surgery Package",
+    "unit": "প্যাকেজ"
+  },
+  {
+    "key": "appendectomy",
+    "idSuffix": "appendectomy",
+    "name": "ল্যাপারোস্কোপিক অ্যাপেন্ডিসেকটমি",
+    "category": "Surgery Package",
+    "unit": "প্যাকেজ"
+  },
+  {
+    "key": "gallbladder",
+    "idSuffix": "gallbladder",
+    "name": "ল্যাপারোস্কোপিক গলব্লাডার সার্জারি",
+    "category": "Surgery Package",
+    "unit": "প্যাকেজ"
+  },
+  {
+    "key": "emergencyObs",
+    "idSuffix": "emergency",
+    "name": "জরুরি বিভাগ অবজারভেশন বেড চার্জ",
+    "category": "Emergency & Others",
+    "unit": "প্রতি ভিজিট"
+  },
+  {
+    "key": "oxygenPerHour",
+    "idSuffix": "oxygen",
+    "name": "সেন্ট্রাল অক্সিজেন সাপোর্ট চার্জ",
+    "category": "Emergency & Others",
+    "unit": "প্রতি ঘণ্টা"
+  }
+]

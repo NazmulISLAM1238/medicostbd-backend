@@ -1,0 +1,32 @@
+{
+  "name": "medicostbd-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MediCostBD Backend API — Express + MySQL/MongoDB + DeepSeek/OpenAI-compatible AI",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "clean": "node -e \"require('node:fs').rmSync('dist', { recursive: true, force: true })\"",
+    "build": "npm run clean && tsc -p tsconfig.build.json",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test \"src/**/*.test.ts\"",
+    "hash:admin": "node scripts/hash-admin-password.mjs",
+    "setup:admin": "node scripts/setup-admin-users.mjs"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mongoose": "^9.11.4",
+    "mysql2": "^3.24.6",
+    "openai": "^4.73.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.7.2"
+  }
+}
