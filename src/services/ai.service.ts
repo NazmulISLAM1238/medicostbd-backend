@@ -11,7 +11,8 @@
  * remain supported through the AI_* environment variables.
  */
 
-import OpenAI from "openai";
+import { OpenAI } from "openai";
+import type { ChatCompletionMessageParam } from "openai/resources/chat/completions";
 
 // ── Init OpenAI client ──────────────────────────────────────────────────────
 
@@ -215,9 +216,9 @@ export async function healthChat(
 
   try {
     const config = getAiConfig();
-    const messages: OpenAI.ChatCompletionMessageParam[] = [
+    const messages: ChatCompletionMessageParam[] = [
       { role: "system", content: SYSTEM_PROMPT },
-      ...history.map((m) => ({ role: m.role, content: m.content }) as OpenAI.ChatCompletionMessageParam),
+      ...history.map((m) => ({ role: m.role, content: m.content }) as ChatCompletionMessageParam),
       { role: "user", content: userMessage },
     ];
 
