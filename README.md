@@ -145,6 +145,28 @@ For the Vercel frontend at `https://medicostbd-a-f.vercel.app`, the backend
 allows that origin by default. Set any additional deployed frontend/custom
 domain in `CORS_ORIGIN` as a comma-separated origin list.
 
+### Vercel deployment
+
+Import the backend repository as a separate Vercel project and keep its root
+directory at the repository root. Vercel detects the Express app in
+`src/server.ts`; keep the default Express build settings rather than setting a
+static output directory. The root [`vercel.json`](./vercel.json) includes the
+runtime seed JSON files in the function bundle.
+
+Add these production environment variables to the Vercel project before
+deploying:
+
+| Variable | Value |
+|---|---|
+| `DB_DRIVER` | `mongodb` |
+| `MONGODB_URI` | Atlas connection string (keep it secret) |
+| `MONGODB_DB_NAME` | `medicostbd` |
+| `SESSION_SECRET` | A random secret with at least 32 characters |
+
+Vercel sets `NODE_ENV=production`. Atlas Network Access must allow connections
+from the deployment. After deployment, verify `/api/health` and `/api/catalog`;
+the latter should return seeded catalog data.
+
 ### No DB (development only)
 
 If neither MySQL nor MongoDB is configured, development stores data in
