@@ -1,6 +1,27 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { isAllowedAdminOrigin, isAllowedApiOrigin } from "./api-origin.js";
+import {
+  getAllowedOrigins,
+  isAllowedAdminOrigin,
+  isAllowedApiOrigin,
+} from "./api-origin.js";
+
+test("deployed frontend origin remains allowed with a custom CORS_ORIGIN", () => {
+  const allowedOrigins = getAllowedOrigins("https://custom.example.com");
+
+  assert.equal(
+    isAllowedApiOrigin(
+      "https://medicostbd-a-f.vercel.app",
+      allowedOrigins,
+      false
+    ),
+    true
+  );
+  assert.equal(
+    isAllowedApiOrigin("https://custom.example.com", allowedOrigins, false),
+    true
+  );
+});
 
 test("admin origins remain allowed when CORS_ORIGIN is customized", () => {
   const allowedOrigins = ["http://localhost:3000"];

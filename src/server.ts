@@ -16,7 +16,11 @@ import { sonaliSimulationEnabled, sonaliSimulationRoutes } from "./routes/sonali
 import { startBundleReminderScheduler } from "./services/bundle-reminder.service.js";
 import { provisionDemoCustomer } from "./services/demo-customer.service.js";
 import { validateAdminConfiguration } from "./services/admin-rbac.service.js";
-import { isAllowedAdminOrigin, isAllowedApiOrigin } from "./services/api-origin.js";
+import {
+  getAllowedOrigins,
+  isAllowedAdminOrigin,
+  isAllowedApiOrigin,
+} from "./services/api-origin.js";
 
 const PORT = Number(process.env.PORT || 8000);
 
@@ -50,12 +54,7 @@ async function startServer() {
   });
 
   // ── CORS Configuration ──────────────────────────────────────────────────
-  const allowedOrigins = (
-    process.env.CORS_ORIGIN ||
-    "http://localhost:3000,http://localhost:5173,http://admin.localhost:3000"
-  )
-    .split(",")
-    .map((s) => s.trim());
+  const allowedOrigins = getAllowedOrigins(process.env.CORS_ORIGIN);
 
   app.use(
     cors({

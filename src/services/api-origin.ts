@@ -1,3 +1,22 @@
+const DEPLOYED_FRONTEND_ORIGIN = "https://medicostbd-a-f.vercel.app";
+const LOCAL_API_ORIGINS = [
+  "http://localhost:3000",
+  "http://localhost:5173",
+  "http://admin.localhost:3000",
+];
+
+export function getAllowedOrigins(configuredOrigins?: string): string[] {
+  const origins = configuredOrigins?.trim()
+    ? configuredOrigins.split(",")
+    : LOCAL_API_ORIGINS;
+  return [
+    ...new Set([
+      DEPLOYED_FRONTEND_ORIGIN,
+      ...origins.map((origin) => origin.trim()).filter(Boolean),
+    ]),
+  ];
+}
+
 export function isAllowedAdminOrigin(
   origin: string,
   configuredAdminHost?: string

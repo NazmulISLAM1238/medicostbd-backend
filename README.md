@@ -66,7 +66,7 @@ sharing the same `SESSION_SECRET`.
 | `AI_MODEL` | No | Provider model override |
 | `AI_MAX_TOKENS` | No | default: `1000` |
 | `SESSION_SECRET` | Yes in production | Random string of at least 32 characters |
-| `CORS_ORIGIN` | No | Comma-separated origins (default: `http://localhost:3000,http://localhost:5173`) |
+| `CORS_ORIGIN` | No | Comma-separated origins; `https://medicostbd-a-f.vercel.app` is always allowed |
 | `ADMIN_USERS` | Yes, for RBAC admins | JSON array of accounts with `email`, `role`, and scrypt `passwordHash`; roles: `owner`, `catalog_manager`, `order_manager`, `report_viewer`; create local accounts with `npm run setup:admin` |
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD_HASH` | Legacy fallback | One `owner` account; generate the scrypt hash with `npm run hash:admin -- <strong password>` |
 | `ADMIN_PASSWORD`, `ADMIN_CATALOG_*`, `ADMIN_ORDERS_*`, `ADMIN_REPORTS_*` | Local development only | Separate plaintext role credentials; rejected in production. Prefer `ADMIN_USERS` scrypt hashes. |
@@ -141,6 +141,9 @@ talks to the database directly; all reads/writes flow through this API.
 ### MongoDB
 
 Set `MONGODB_URI` in `.env`. Collections are auto-created with seed data on first run.
+For the Vercel frontend at `https://medicostbd-a-f.vercel.app`, the backend
+allows that origin by default. Set any additional deployed frontend/custom
+domain in `CORS_ORIGIN` as a comma-separated origin list.
 
 ### No DB (development only)
 
