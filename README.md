@@ -149,9 +149,11 @@ domain in `CORS_ORIGIN` as a comma-separated origin list.
 
 Import the backend repository as a separate Vercel project and keep its root
 directory at the repository root. Vercel detects the Express app in
-`src/server.ts`; keep the default Express build settings rather than setting a
-static output directory. The root [`vercel.json`](./vercel.json) includes the
-runtime seed JSON files in the function bundle.
+`src/server.ts`, which exports a default request handler for the function
+runtime; the local HTTP listener only starts outside Vercel. Keep the default
+Express build settings rather than setting a static output directory. The root
+[`vercel.json`](./vercel.json) includes the runtime seed JSON files in the
+function bundle.
 
 Add these production environment variables to the Vercel project before
 deploying:

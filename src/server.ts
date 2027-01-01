@@ -6,7 +6,7 @@
  *
  * Frontend (medicostbd-A-F) connects to this via VITE_API_BASE_URL or Vite proxy.
  */
-
+import type { Request, Response } from "express";
 import "dotenv/config";
 import express from "express";
 import cors from "cors";
@@ -24,7 +24,7 @@ import {
 
 const PORT = Number(process.env.PORT || 8000);
 
-async function startServer() {
+async function createApp() {
   validateAdminConfiguration();
   if (
     process.env.NODE_ENV === "production" &&
@@ -195,9 +195,28 @@ async function startServer() {
     });
   });
 
-  // ── Start Listening ─────────────────────────────────────────────────────
-  app.listen(PORT, "0.0.0.0", () => {
-    console.log(`
+  return { app, dbStatus, allowedOrigins };
+}
+
+const appPromise = createApp();
+
+export default async function handler(
+  req: Request,
+  res: Response
+): Promise<void> {
+  const { app } = await appPromise;
+  app(req, res);
+}
+
+if (process.env.VERCEL === "1") {
+  void appPromise.catch((err) => {
+    console.error("[MediCostBD Backend] Failed to initialize:", err);
+  });
+} else {
+  void appPromise
+    .then(({ app, dbStatus, allowedOrigins }) =>
+      app.listen(PORT, "0.0.0.0", () => {
+        console.log(`
 ╔══════════════════════════════════════════════════════════════╗
 ║                  MediCostBD Backend API                     ║
 ╠══════════════════════════════════════════════════════════════╣
@@ -207,10 +226,10 @@ async function startServer() {
 ║  CORS:      ${allowedOrigins.join(", ").slice(0, 42).padEnd(42)}║
 ╚══════════════════════════════════════════════════════════════╝
     `);
-  });
+      })
+    )
+    .catch((err) => {
+      console.error("[MediCostBD Backend] Failed to start:", err);
+      process.exit(1);
+    });
 }
-
-startServer().catch((err) => {
-  console.error("[MediCostBD Backend] Failed to start:", err);
-  process.exit(1);
-});
